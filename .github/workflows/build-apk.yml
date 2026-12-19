@@ -27,7 +27,7 @@ jobs:
           distribution: temurin
           java-version: 17
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
       - run: npm ci
       - run: npx vite build --base ./
       - name: Capacitor
