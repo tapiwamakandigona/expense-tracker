@@ -143,6 +143,9 @@ export default function App() {
           </button>
         </div>
 
+        {!showForm && expenses.length === 0 && (
+          <p style={{padding: '1rem', lineHeight: 1.6}}>Choose + Add to record your first transaction. Try an expense of $5 for lunch under Food. Entries stay in this browser, so export a CSV before clearing site data.</p>
+        )}
         {showForm && (
           <div className="add-form">
             <div className="type-toggle">
